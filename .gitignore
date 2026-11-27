@@ -1,0 +1,44 @@
+# Connect IQ binaries / build
+bin/
+internal-mir/
+*.prg
+*.iq
+*.prg.debug.xml
+
+# Dependencies
+node_modules/
+
+# Firebase
+.firebase/
+*.log
+firebase-debug.log
+firebase-debug.*.log
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+serviceAccount.json
+*-firebase-adminsdk-*.json
+developer_key
+*.der
+
+# Logs / cache
+*.log
+.npm/
+.cache/
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE (optional local)
+.idea/
+*.swp
+*~
+
+# Cursor + project docs (local for now; not versioned)
+.cursor/
+docs/
